@@ -291,6 +291,6 @@
 	"status_overlay-non_global": "D'Statistik {metricName} ass net disponibel fir all Projeten. Sicht eng spezifesch Wiki eraus.",
 	"status_overlay-non_global_family": "D'Statistik {metricName} ass net disponibel fir {project}. Sicht eng spezifesch Wiki eraus.",
 	"status_overlay-loading": "Luede vun de Statistiken...",
-	"status_overlay-general_error": "Et ass eppes schif gaangen",
+	"status_overlay-general_error": "Et ass eppes schifgaangen",
 	"widget_header-subtitle_for_last_month": "{subtitle} fir {lastMonthLabel}"
 }
